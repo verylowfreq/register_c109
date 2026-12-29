@@ -11,10 +11,10 @@
 //  パスを指定すれば差し替えられる（sw.js の CACHE_NAME も上げること）。
 // ============================================================
 window.PRODUCTS = [
-  { id: "ms04", name: "マイコンでサイバーデッキ製作記", desc: "新刊・全40ページ。Linuxを使わずにポータブル端末を自作（ESP32-S3, SSH, SKK日本語入力, wasm）", price: 1000, image: "" },
-  { id: "ms05", name: "カラーバッジ MIMI", desc: "コミケ新登場。画像&動画表示、USB Type-C、Android & PC接続でミニモニター", price: 5000, image: "" },
+  { id: "ms04", name: "マイコンでサイバーデッキ製作記", desc: "コミケ新刊・全40ページ。Linuxを使わずにポータブル端末を自作（ESP32-S3, SSH, SKK日本語入力, wasm）", price: 1000, image: "https://raw.githubusercontent.com/verylowfreq/register_c109/main/docs/images/mcu_cyberdeck_log.jpg" },
+  { id: "ms05", name: "カラーバッジ MIMI", desc: "コミケ新登場。画像&動画表示、USB Type-C、Android & PC接続でミニモニター", price: 5000, image: "https://raw.githubusercontent.com/verylowfreq/register_c109/main/docs/images/colorbadge_mimi.jpg" },
   { id: "p01", name: "振って応援ペンライト", desc: "振るだけでYouTubeライブにチャットが送れる", price: 11000, image: "https://raw.githubusercontent.com/verylowfreq/register_c108/main/docs/images/penlight.jpg" },
-  { id: "ms06", name: "サイバーデッキ基板", desc: "要補修", price: 500, image: "" },
+  { id: "ms06", name: "サイバーデッキ基板", desc: "要補修", price: 500, image: "https://raw.githubusercontent.com/verylowfreq/register_c109/main/docs/images/cyd_kusabi_pcb.jpg" },
 
   { id: "ms01", name: "三峰スズ 光る！イラスト基板 完成品", desc: "組み立て済み", price: 1000, image: "https://raw.githubusercontent.com/verylowfreq/register_c108/main/docs/images/suzuillustpcb_1.jpg" },
   { id: "ms02", name: "三峰スズ 光る！イラスト基板 基板のみ", desc: "基板単体（要組み立て）", price: 500, image: "https://raw.githubusercontent.com/verylowfreq/register_c108/main/docs/images/suzuillustpcb_2.jpg" },
